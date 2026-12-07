@@ -1,0 +1,23 @@
+PROPERTY                             DESCRIPTION
+
+1.flex-box
+display:flex                         creates a flex container
+flex-direction                       defines row or column direction
+justify-content                      aligns items along the main axis
+align-items                          aligns items along the main axis
+flex-wrap                            allows items to wrap
+gap                                  adds space between items
+
+
+2.Grid
+display:grid                         Creates a grid container
+grid-template-columns                defines the number and size of the coumns
+grid-template-rows                   defines the number and size of rows
+gap                                  adds space between rows and columns
+grid-columns                         controls an item's column placement
+grid-rows                            controls an item's row placement
+grid-template-columns:repeat(3,1fr)  Creates 3 equal-width columns in a css grid layout
+
+what is fr
+fr stands for fractional unit
+it distributes the available space proportionally

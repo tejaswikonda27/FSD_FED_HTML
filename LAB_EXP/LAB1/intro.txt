@@ -1,0 +1,4 @@
+Lab Experiment 1: Semantic, Accessible HTML & the Browser Model (M1)
+Scenario: University Student Activity Management Portal
+
+A university wants to develop a Student Activity Management Portal where students can view upcoming events, explore university activities and register for events. You are assigned to develop the webpage based on a given Figma design using semantic HTML and accessibility standards.
