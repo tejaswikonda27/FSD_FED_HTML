@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Numbers</title>
+
+</head>
+<body>
+    
+    <h2>two numbers</h2>
+    <p>Addition</p>
+    <input type="number" id="num1" placeholder="Enter num1"/>
+    <input type="number" id="num2" placeholder="Enter num2"/>
+    <button onclick="dispalyNumber()">add</button>
+    <br/> <br/>
+    <h3 id="result"></h3>
+    <p>Multiplication</p>
+    <input type="number" id="num x" placeholder="Enter num1"/>
+    <input type="number" id="num y" placeholder="Enter num2"/>
+    <button onclick="dispalyNumber()">multiply</button>
+    <br/> <br/>
+    <h4 id="result2"></h4>
+    <script>
+        function dispalyNumber()
+        {
+        let a=Number(document.getElementById("num1").value);
+        let b=Number(document.getElementById("num2").value);
+        let sum=a+b;
+        document.getElementById("result").innerHTML="Addition= " +sum;
+       
+        
+        let x=Number(document.getElementById("num x").value);
+        let y=Number(document.getElementById("num y").value);
+        let multiply=x*y;
+        document.getElementById("result2").innerHTML="Multiplication= "+multiply;
+        }
+    </script>
+
+</body>
+</html>
