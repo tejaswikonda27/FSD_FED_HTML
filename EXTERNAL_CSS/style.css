@@ -1,0 +1,23 @@
+body{
+    background-color: aquamarine;
+    font-style: 20px;
+}
+h1
+{
+    color: beige;
+    font-size: 20px;
+}
+p{
+    color: cadetblue;
+    font-size: 50px;
+}
+h2
+{
+    color: aliceblue;
+}
+button
+{
+    background-color: chocolate;
+    color: antiquewhite;
+    border: 0cqi;
+}
